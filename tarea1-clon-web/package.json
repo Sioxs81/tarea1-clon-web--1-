@@ -1,0 +1,12 @@
+{
+  "name": "tarea1-clon-web",
+  "version": "1.0.0",
+  "description": "Clon de sección de blog con HTML semántico y CSS puro — Tarea 1 Desarrollo Web",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "open src/index.html"
+  },
+  "keywords": ["html", "css", "blog", "clone", "semantic"],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}

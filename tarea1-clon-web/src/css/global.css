@@ -4,60 +4,69 @@
 
 
 :root {
- 
-  --color-primario: #2c7a4b;        /* verde editorial */
-  --color-secundario: #1a1a2e;      /* fondo oscuro nav */
-  --color-acento: #e8b84b;          /* dorado para detalles */
 
-  
+  /* colores principales que voy a usar en toda la página */
+  --color-primario: #2c7a4b;
+  /* verde editorial */
+  --color-secundario: #1a1a2e;
+  /* fondo oscuro nav */
+  --color-acento: #e8b84b;
+  /* dorado para detalles */
+
+  /* colores por categoría para distinguir mejor las secciones */
   --color-lifestyle: #3a7bd5;
   --color-health: #e74c3c;
   --color-gaming: #f39c12;
   --color-travel: #27ae60;
 
-  
+  /* tonos de texto para diferentes partes */
   --color-texto: #333333;
   --color-texto-suave: #777777;
   --color-texto-muy-suave: #aaaaaa;
 
-  
+  /* fondos y bordes generales */
   --color-fondo: #f5f5f0;
   --color-fondo-blanco: #ffffff;
   --color-fondo-widget: #fafaf8;
   --color-borde: #e0ddd5;
 
-  
+  /* tipografías del diseño */
   --fuente-titular: 'Playfair Display', Georgia, serif;
   --fuente-cuerpo: 'Source Sans 3', 'Helvetica Neue', sans-serif;
 
-  
+  /* espacios para mantener orden y separación */
   --espacio-xs: 0.5rem;
   --espacio-sm: 1rem;
   --espacio-md: 1.5rem;
   --espacio-lg: 2.5rem;
   --espacio-xl: 4rem;
 
- 
+  /* bordes redondeados y sombras */
   --radio-sm: 4px;
   --radio-md: 8px;
   --sombra-card: 0 2px 12px rgba(0, 0, 0, 0.08);
   --sombra-hover: 0 6px 24px rgba(0, 0, 0, 0.14);
 
-  
+  /* tiempo de transición para que todo se vea más suave */
   --transicion: 0.25s ease;
 }
 
 
-*, *::before, *::after {
+/* reinicio básico para que los elementos se comporten más parejo */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* desplazamiento suave cuando se navega por anclas */
 html {
   scroll-behavior: smooth;
 }
 
+/* estilo general de toda la página */
 body {
   font-family: var(--fuente-cuerpo);
   font-size: 1rem;
@@ -66,22 +75,26 @@ body {
   background-color: var(--color-fondo);
 }
 
+/* imágenes responsivas para que no se salgan del contenedor */
 img {
   display: block;
   max-width: 100%;
   height: auto;
 }
 
+/* quitar viñetas por defecto de las listas */
 ul {
   list-style: none;
 }
 
+/* links sin subrayado y con color heredado */
 a {
   text-decoration: none;
   color: inherit;
 }
 
 
+/* clase para ocultar contenido solo visualmente, útil para accesibilidad */
 .sr-only {
   position: absolute !important;
   width: 1px;
@@ -94,6 +107,7 @@ a {
   border: 0;
 }
 
+/* contenedor central para que el contenido no se vea tan ancho */
 .container {
   width: 100%;
   max-width: 960px;
@@ -102,6 +116,7 @@ a {
 }
 
 
+/* encabezado principal de la página */
 .site-header {
   background-color: var(--color-secundario);
   padding: var(--espacio-sm) 0;
@@ -111,6 +126,7 @@ a {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
+/* acomoda logo y menú en una sola fila */
 .header-inner {
   display: flex;
   align-items: center;
@@ -119,6 +135,7 @@ a {
 }
 
 
+/* estilo del logo */
 .logo {
   font-family: var(--fuente-titular);
   font-size: 1.5rem;
@@ -129,17 +146,20 @@ a {
 }
 
 
+/* cambia el color del logo al pasar el mouse */
 .logo:hover {
   color: var(--color-acento);
 }
 
 
+/* menú de navegación en forma horizontal */
 .main-nav ul {
   display: flex;
   gap: var(--espacio-md);
   flex-wrap: wrap;
 }
 
+/* links del menú con estilo de mayúsculas */
 .main-nav a {
   font-size: 0.85rem;
   font-weight: 600;
@@ -152,16 +172,19 @@ a {
 }
 
 
+/* efecto visual cuando el usuario pasa el mouse */
 .main-nav a:hover {
   color: var(--color-acento);
   border-bottom-color: var(--color-acento);
 }
 
 
+/* sección de artículos destacados */
 .featured-section {
   padding: var(--espacio-lg) 0 var(--espacio-md);
 }
 
+/* grid para mostrar las tarjetas destacadas */
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -169,6 +192,7 @@ a {
 }
 
 
+/* tarjeta principal del destacado */
 .featured-card {
   position: relative;
   border-radius: var(--radio-md);
@@ -178,11 +202,13 @@ a {
 }
 
 
+/* pequeño movimiento y sombra al pasar el mouse */
 .featured-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--sombra-hover);
 }
 
+/* imagen del destacado */
 .featured-img {
   width: 100%;
   height: 220px;
@@ -190,15 +216,17 @@ a {
   display: block;
 }
 
+/* capa oscura para que el texto se lea mejor sobre la imagen */
 .featured-overlay {
   position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
   padding: var(--espacio-sm);
-  background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.3) 60%, transparent 100%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 60%, transparent 100%);
 }
 
+/* título del artículo destacado */
 .featured-title {
   font-family: var(--fuente-titular);
   font-size: 1rem;
@@ -208,12 +236,14 @@ a {
   margin: 0.4rem 0 0.25rem;
 }
 
+/* subtítulo o texto secundario del destacado */
 .featured-sub {
   font-size: 0.75rem;
   color: rgba(255, 255, 255, 0.7);
 }
 
 
+/* etiqueta general para categorías */
 .badge {
   display: inline-block;
   font-size: 0.65rem;
@@ -221,22 +251,37 @@ a {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #ffffff;
-  background-color: var(--color-primario);   /* valor por defecto */
+  background-color: var(--color-primario);
+  /* valor por defecto */
   padding: 2px 8px;
   border-radius: var(--radio-sm);
 }
 
 
-.badge--lifestyle { background-color: var(--color-lifestyle); }
-.badge--health    { background-color: var(--color-health); }
-.badge--gaming    { background-color: var(--color-gaming); }
-.badge--travel    { background-color: var(--color-travel); }
+/* colores específicos según la categoría */
+.badge--lifestyle {
+  background-color: var(--color-lifestyle);
+}
+
+.badge--health {
+  background-color: var(--color-health);
+}
+
+.badge--gaming {
+  background-color: var(--color-gaming);
+}
+
+.badge--travel {
+  background-color: var(--color-travel);
+}
 
 
+/* sección principal del contenido */
 .content-section {
   padding-bottom: var(--espacio-xl);
 }
 
+/* layout general con contenido y barra lateral */
 .content-layout {
   display: grid;
   grid-template-columns: 1fr 300px;
@@ -245,6 +290,7 @@ a {
 }
 
 
+/* tarjeta del artículo principal */
 .main-article {
   background-color: var(--color-fondo-blanco);
   border-radius: var(--radio-md);
@@ -253,6 +299,7 @@ a {
   margin-bottom: var(--espacio-lg);
 }
 
+/* imagen grande del artículo principal */
 .main-article__img {
   width: 100%;
   height: 300px;
@@ -260,6 +307,7 @@ a {
 }
 
 
+/* categoría del artículo principal */
 .main-article .article-category {
   color: var(--color-primario);
   font-size: 0.72rem;
@@ -269,6 +317,7 @@ a {
   padding: var(--espacio-md) var(--espacio-md) 0;
 }
 
+/* título grande del artículo principal */
 .article-title--large {
   font-family: var(--fuente-titular);
   font-size: 1.75rem;
@@ -278,12 +327,14 @@ a {
   padding: 0.4rem var(--espacio-md) 0;
 }
 
+/* metadatos como fecha o autor */
 .article-meta {
   font-size: 0.8rem;
   color: var(--color-texto-suave);
   padding: 0.5rem var(--espacio-md) 0;
 }
 
+/* resumen corto del artículo */
 .article-excerpt {
   font-size: 0.95rem;
   color: var(--color-texto);
@@ -291,6 +342,7 @@ a {
 }
 
 
+/* grid para las tarjetas de artículos secundarios */
 .articles-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -298,6 +350,7 @@ a {
   margin-bottom: var(--espacio-lg);
 }
 
+/* tarjeta individual de artículo */
 .article-card {
   background-color: var(--color-fondo-blanco);
   border-radius: var(--radio-md);
@@ -306,17 +359,20 @@ a {
   transition: transform var(--transicion), box-shadow var(--transicion);
 }
 
+/* efecto al pasar el mouse por la tarjeta */
 .article-card:hover {
   transform: translateY(-3px);
   box-shadow: var(--sombra-hover);
 }
 
+/* imagen pequeña de cada tarjeta */
 .article-card__img {
   width: 100%;
   height: 175px;
   object-fit: cover;
 }
 
+/* título del artículo pequeño */
 .article-card__title {
   font-family: var(--fuente-titular);
   font-size: 1rem;
@@ -326,6 +382,7 @@ a {
   line-height: 1.3;
 }
 
+/* texto resumen de la tarjeta */
 .article-card__excerpt {
   font-size: 0.82rem;
   color: var(--color-texto-suave);
@@ -334,6 +391,7 @@ a {
 }
 
 
+/* enlace para leer más */
 .read-more {
   display: inline-block;
   font-size: 0.78rem;
@@ -343,16 +401,19 @@ a {
   transition: color var(--transicion);
 }
 
+/* cambia el color al pasar el mouse */
 .read-more:hover {
   color: var(--color-acento);
 }
 
 
+/* contenedor del botón para centrarlo */
 .load-more-wrap {
   text-align: center;
   padding-top: var(--espacio-sm);
 }
 
+/* botón para cargar más contenido */
 .btn-load-more {
   display: inline-block;
   font-size: 0.8rem;
@@ -365,18 +426,21 @@ a {
   transition: background-color var(--transicion), color var(--transicion);
 }
 
+/* efecto visual del botón */
 .btn-load-more:hover {
   background-color: var(--color-primario);
   color: #ffffff;
 }
 
 
+/* barra lateral con widgets */
 .sidebar {
   display: flex;
   flex-direction: column;
   gap: var(--espacio-md);
 }
 
+/* caja general de cada widget */
 .widget {
   background-color: var(--color-fondo-blanco);
   border-radius: var(--radio-md);
@@ -385,6 +449,7 @@ a {
 }
 
 
+/* título dentro del widget */
 .widget__title {
   font-family: var(--fuente-titular);
   font-size: 1.05rem;
@@ -393,6 +458,7 @@ a {
   margin-bottom: 0.25rem;
 }
 
+/* subtítulo o texto pequeño del widget */
 .widget__subtitle {
   font-size: 0.78rem;
   color: var(--color-texto-muy-suave);
@@ -400,12 +466,14 @@ a {
 }
 
 
+/* formulario de newsletter */
 .newsletter-form {
   display: flex;
   flex-direction: column;
   gap: var(--espacio-xs);
 }
 
+/* campo de texto del formulario */
 .form-input {
   width: 100%;
   padding: 0.55rem 0.75rem;
@@ -419,6 +487,7 @@ a {
 }
 
 
+/* resalta el input cuando está activo */
 .form-input:focus {
   outline: none;
   border-color: var(--color-primario);
@@ -426,10 +495,12 @@ a {
 }
 
 
+/* estilo del texto de ejemplo */
 .form-input:placeholder-shown {
   color: var(--color-texto-muy-suave);
 }
 
+/* botón de suscripción */
 .btn-subscribe {
   width: 100%;
   padding: 0.65rem;
@@ -445,22 +516,25 @@ a {
   transition: background-color var(--transicion);
 }
 
+/* color del botón al pasar el mouse */
 .btn-subscribe:hover {
   background-color: var(--color-primario);
 }
 
-
+/* pequeño efecto al hacer clic */
 .btn-subscribe:active {
   transform: scale(0.98);
 }
 
 
+/* lista de categorías */
 .category-list {
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
 
+/* cada elemento de la categoría */
 .category-item {
   display: flex;
   justify-content: space-between;
@@ -471,19 +545,23 @@ a {
 }
 
 
+/* quita la línea del último elemento */
 .category-item:last-child {
   border-bottom: none;
 }
 
+/* cuando se pasa el mouse por el item, cambia el nombre */
 .category-item:hover .category-name {
   color: var(--color-primario);
 }
 
+/* nombre de la categoría */
 .category-name {
   font-weight: 600;
   transition: color var(--transicion);
 }
 
+/* contador de publicaciones */
 .category-count {
   font-size: 0.82rem;
   color: var(--color-texto-suave);
@@ -491,18 +569,21 @@ a {
 }
 
 
+/* lista de publicaciones recientes */
 .recent-list {
   display: flex;
   flex-direction: column;
   gap: var(--espacio-sm);
 }
 
+/* cada item reciente */
 .recent-item {
   display: flex;
   gap: var(--espacio-sm);
   align-items: flex-start;
 }
 
+/* miniatura de la publicación reciente */
 .recent-thumb {
   width: 64px;
   height: 64px;
@@ -511,6 +592,7 @@ a {
   flex-shrink: 0;
 }
 
+/* título de la publicación reciente */
 .recent-title {
   font-size: 0.85rem;
   font-weight: 600;
@@ -520,22 +602,26 @@ a {
   transition: color var(--transicion);
 }
 
+/* cambia el título al pasar el mouse */
 .recent-item:hover .recent-title {
   color: var(--color-primario);
 }
 
+/* fecha de la publicación reciente */
 .recent-date {
   font-size: 0.75rem;
   color: var(--color-texto-muy-suave);
 }
 
 
+/* pie de página */
 .site-footer {
   background-color: var(--color-secundario);
   color: rgba(255, 255, 255, 0.6);
   padding: var(--espacio-md) 0;
 }
 
+/* contenido interno del footer */
 .footer-inner {
   display: flex;
   justify-content: space-between;
@@ -544,20 +630,24 @@ a {
   gap: var(--espacio-sm);
 }
 
+/* texto de copyright */
 .footer-copy {
   font-size: 0.82rem;
 }
 
+/* navegación del footer */
 .footer-nav {
   display: flex;
   gap: var(--espacio-md);
 }
 
+/* enlaces del footer */
 .footer-nav a {
   font-size: 0.82rem;
   transition: color var(--transicion);
 }
 
+/* cambio de color en los links del footer */
 .footer-nav a:hover {
   color: var(--color-acento);
 }

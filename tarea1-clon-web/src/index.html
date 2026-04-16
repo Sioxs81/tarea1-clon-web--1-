@@ -1,311 +1,268 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Daily Read — Blog</title>
 
-  
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Read — Blog</title>
 
-    
-    <link rel="stylesheet" href="css/global.css" />
-  </head>
+  <!-- fuentes que se usan en el diseño -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap"
+    rel="stylesheet" />
 
-  <body>
-    
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#" class="logo">The Daily Read</a>
-        <nav class="main-nav" aria-label="Navegación principal">
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Lifestyle</a></li>
-            <li><a href="#">Health</a></li>
-            <li><a href="#">Gaming</a></li>
-            <li><a href="#">Travel</a></li>
-            <li><a href="#">Food</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+  <!-- hoja de estilos principal -->
+  <link rel="stylesheet" href="css/global.css" />
+</head>
 
-   
-    <main>
+<body>
+  <!-- encabezado de la página con logo y menú -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">The Daily Read</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Lifestyle</a></li>
+          <li><a href="#">Health</a></li>
+          <li><a href="#">Gaming</a></li>
+          <li><a href="#">Travel</a></li>
+          <li><a href="#">Food</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-      
-      <section class="featured-section" aria-label="Artículos destacados">
-        <div class="container">
-          <div class="featured-grid">
+  <main>
+    <!-- sección de artículos destacados -->
+    <section class="featured-section" aria-label="Artículos destacados">
+      <div class="container">
+        <div class="featured-grid">
 
-           
-            <article class="featured-card">
-              <img
-                src="https://picsum.photos/seed/mountain/600/400"
-                alt="Montañas nevadas reflejadas en un lago cristalino"
-                class="featured-img"
-              />
-              <div class="featured-overlay">
-                <span class="badge badge--lifestyle">Lifestyle</span>
-                <h2 class="featured-title">The Most Popular Places to Visit in the World</h2>
-                <p class="featured-sub">Top Places</p>
-              </div>
-            </article>
+          <!-- primer artículo destacado -->
+          <article class="featured-card">
+            <img src="https://picsum.photos/seed/mountain/600/400"
+              alt="Montañas nevadas reflejadas en un lago cristalino" class="featured-img" />
+            <div class="featured-overlay">
+              <span class="badge badge--lifestyle">Lifestyle</span>
+              <h2 class="featured-title">The Most Popular Places to Visit in the World</h2>
+              <p class="featured-sub">Top Places</p>
+            </div>
+          </article>
 
-           
-            <article class="featured-card">
-              <img
-                src="https://picsum.photos/seed/yoga/600/400"
-                alt="Persona practicando yoga en la playa al atardecer"
-                class="featured-img"
-              />
-              <div class="featured-overlay">
-                <span class="badge badge--health">Health</span>
-                <h2 class="featured-title">Does Exercise Help with your Productivity</h2>
-                <p class="featured-sub">Health Chat</p>
-              </div>
-            </article>
+          <!-- segundo artículo destacado -->
+          <article class="featured-card">
+            <img src="https://picsum.photos/seed/yoga/600/400" alt="Persona practicando yoga en la playa al atardecer"
+              class="featured-img" />
+            <div class="featured-overlay">
+              <span class="badge badge--health">Health</span>
+              <h2 class="featured-title">Does Exercise Help with your Productivity</h2>
+              <p class="featured-sub">Health Chat</p>
+            </div>
+          </article>
 
-            
-            <article class="featured-card">
-              <img
-                src="https://picsum.photos/seed/gaming/600/400"
-                alt="Controlador de videojuegos sobre una mesa iluminada"
-                class="featured-img"
-              />
-              <div class="featured-overlay">
-                <span class="badge badge--gaming">Gaming</span>
-                <h2 class="featured-title">Can Playing Video Games Help Reduce Stress?</h2>
-                <p class="featured-sub">Game Play</p>
-              </div>
-            </article>
+          <!-- tercer artículo destacado -->
+          <article class="featured-card">
+            <img src="https://picsum.photos/seed/gaming/600/400"
+              alt="Controlador de videojuegos sobre una mesa iluminada" class="featured-img" />
+            <div class="featured-overlay">
+              <span class="badge badge--gaming">Gaming</span>
+              <h2 class="featured-title">Can Playing Video Games Help Reduce Stress?</h2>
+              <p class="featured-sub">Game Play</p>
+            </div>
+          </article>
 
-          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      
-      <section class="content-section" aria-label="Contenido del blog">
-        <div class="container content-layout">
+    <!-- contenido principal del blog -->
+    <section class="content-section" aria-label="Contenido del blog">
+      <div class="container content-layout">
 
-          
-          <div class="articles-col">
+        <!-- columna principal con artículos -->
+        <div class="articles-col">
 
-            
-            <article class="main-article">
-              <img
-                src="https://picsum.photos/seed/lake/800/500"
-                alt="Vista aérea de un lago rodeado de bosque verde"
-                class="main-article__img"
-              />
-              <p class="article-category">Travel</p>
-              <h2 class="article-title--large">Where to Visit on Your Next Vacation</h2>
-              <p class="article-meta">Written by Jane Doe on December 02, 2019</p>
-              <p class="article-excerpt">
-                There are thousands of places you can visit on your next vacation.
-                In this post we'll show you the top destinations to consider for
-                your next adventure...
+          <!-- artículo principal -->
+          <article class="main-article">
+            <img src="https://picsum.photos/seed/lake/800/500" alt="Vista aérea de un lago rodeado de bosque verde"
+              class="main-article__img" />
+            <p class="article-category">Travel</p>
+            <h2 class="article-title--large">Where to Visit on Your Next Vacation</h2>
+            <p class="article-meta">Written by Jane Doe on December 02, 2019</p>
+            <p class="article-excerpt">
+              There are thousands of places you can visit on your next vacation.
+              In this post we'll show you the top destinations to consider for
+              your next adventure...
+            </p>
+            <a href="#" class="read-more">Continue Reading ↗</a>
+          </article>
+
+          <!-- cuadrícula con artículos secundarios -->
+          <div class="articles-grid">
+
+            <!-- tarjeta 1 -->
+            <article class="article-card">
+              <img src="https://picsum.photos/seed/bonfire/400/280"
+                alt="Grupo de amigos alrededor de una fogata en la playa" class="article-card__img" />
+              <h3 class="article-card__title">Time for the Beach and Friends</h3>
+              <p class="article-card__excerpt">
+                Many people live so close to amazing scenery, yet they rarely
+                take the time to explore it...
               </p>
               <a href="#" class="read-more">Continue Reading ↗</a>
             </article>
 
-        
-            <div class="articles-grid">
+            <!-- tarjeta 2 -->
+            <article class="article-card">
+              <img src="https://picsum.photos/seed/cosmos/400/280"
+                alt="Cielo nocturno estrellado reflejado en un lago de montaña" class="article-card__img" />
+              <h3 class="article-card__title">Are you Ready for an Experience?</h3>
+              <p class="article-card__excerpt">
+                Check out these awesome places you'll want to visit as you set
+                your next adventure plans...
+              </p>
+              <a href="#" class="read-more">Continue Reading ↗</a>
+            </article>
 
-              <article class="article-card">
-                <img
-                  src="https://picsum.photos/seed/bonfire/400/280"
-                  alt="Grupo de amigos alrededor de una fogata en la playa"
-                  class="article-card__img"
-                />
-                <h3 class="article-card__title">Time for the Beach and Friends</h3>
-                <p class="article-card__excerpt">
-                  Many people live so close to amazing scenery, yet they rarely
-                  take the time to explore it...
-                </p>
-                <a href="#" class="read-more">Continue Reading ↗</a>
-              </article>
+            <!-- tarjeta 3 -->
+            <article class="article-card">
+              <img src="https://picsum.photos/seed/forest/400/280"
+                alt="Niños jugando en un bosque de otoño con hojas coloridas" class="article-card__img" />
+              <h3 class="article-card__title">Take Me Back in Time</h3>
+              <p class="article-card__excerpt">
+                How nice would that be to go back in time and enjoy the youth
+                once more...
+              </p>
+              <a href="#" class="read-more">Continue Reading ↗</a>
+            </article>
 
-              <article class="article-card">
-                <img
-                  src="https://picsum.photos/seed/cosmos/400/280"
-                  alt="Cielo nocturno estrellado reflejado en un lago de montaña"
-                  class="article-card__img"
-                />
-                <h3 class="article-card__title">Are you Ready for an Experience?</h3>
-                <p class="article-card__excerpt">
-                  Check out these awesome places you'll want to visit as you set
-                  your next adventure plans...
-                </p>
-                <a href="#" class="read-more">Continue Reading ↗</a>
-              </article>
+            <!-- tarjeta 4 -->
+            <article class="article-card">
+              <img src="https://picsum.photos/seed/runner/400/280" alt="Atleta corriendo en una pista al amanecer"
+                class="article-card__img" />
+              <h3 class="article-card__title">Here are the Best Ways to Train</h3>
+              <p class="article-card__excerpt">
+                Learn about the best ways to train to get the most of your
+                workout routine...
+              </p>
+              <a href="#" class="read-more">Continue Reading ↗</a>
+            </article>
 
-              <article class="article-card">
-                <img
-                  src="https://picsum.photos/seed/forest/400/280"
-                  alt="Niños jugando en un bosque de otoño con hojas coloridas"
-                  class="article-card__img"
-                />
-                <h3 class="article-card__title">Take Me Back in Time</h3>
-                <p class="article-card__excerpt">
-                  How nice would that be to go back in time and enjoy the youth
-                  once more...
-                </p>
-                <a href="#" class="read-more">Continue Reading ↗</a>
-              </article>
+          </div><!-- /articles-grid -->
 
-              <article class="article-card">
-                <img
-                  src="https://picsum.photos/seed/runner/400/280"
-                  alt="Atleta corriendo en una pista al amanecer"
-                  class="article-card__img"
-                />
-                <h3 class="article-card__title">Here are the Best Ways to Train</h3>
-                <p class="article-card__excerpt">
-                  Learn about the best ways to train to get the most of your
-                  workout routine...
-                </p>
-                <a href="#" class="read-more">Continue Reading ↗</a>
-              </article>
+          <!-- botón para cargar más artículos -->
+          <div class="load-more-wrap">
+            <a href="#" class="btn-load-more">LOAD MORE ARTICLES</a>
+          </div>
 
-            </div><!-- /articles-grid -->
+        </div><!-- /articles-col -->
 
-          
-            <div class="load-more-wrap">
-              <a href="#" class="btn-load-more">LOAD MORE ARTICLES</a>
-            </div>
+        <!-- barra lateral con widgets -->
+        <aside class="sidebar" aria-label="Barra lateral">
 
-          </div><!-- /articles-col -->
+          <!-- widget de suscripción -->
+          <div class="widget widget--newsletter">
+            <h3 class="widget__title">Subscribe to our Newsletter</h3>
+            <p class="widget__subtitle">No Spam. Only one email per week.</p>
 
-    
-          <aside class="sidebar" aria-label="Barra lateral">
+            <form class="newsletter-form" action="#" method="post" novalidate>
+              <div class="form-group">
+                <label for="first-name" class="sr-only">Nombre</label>
+                <input type="text" id="first-name" name="first_name" placeholder="First Name" class="form-input"
+                  required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="sr-only">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Email Address" class="form-input" required />
+              </div>
+              <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+            </form>
+          </div>
 
-           
-            <div class="widget widget--newsletter">
-              <h3 class="widget__title">Subscribe to our Newsletter</h3>
-              <p class="widget__subtitle">No Spam. Only one email per week.</p>
+          <!-- widget de categorías -->
+          <div class="widget widget--categories">
+            <h3 class="widget__title">Categories</h3>
+            <ul class="category-list">
+              <li class="category-item">
+                <span class="category-name">Lifestyle</span>
+                <span class="category-count">32</span>
+              </li>
+              <li class="category-item">
+                <span class="category-name">Health</span>
+                <span class="category-count">41</span>
+              </li>
+              <li class="category-item">
+                <span class="category-name">Gaming</span>
+                <span class="category-count">27</span>
+              </li>
+              <li class="category-item">
+                <span class="category-name">Travel</span>
+                <span class="category-count">21</span>
+              </li>
+              <li class="category-item">
+                <span class="category-name">Food</span>
+                <span class="category-count">15</span>
+              </li>
+              <li class="category-item">
+                <span class="category-name">Business</span>
+                <span class="category-count">28</span>
+              </li>
+            </ul>
+          </div>
 
-              <form class="newsletter-form" action="#" method="post" novalidate>
-                <div class="form-group">
-                  <label for="first-name" class="sr-only">Nombre</label>
-                  <input
-                    type="text"
-                    id="first-name"
-                    name="first_name"
-                    placeholder="First Name"
-                    class="form-input"
-                    required
-                  />
+          <!-- widget de publicaciones recientes -->
+          <div class="widget widget--recent">
+            <h3 class="widget__title">Recent Posts</h3>
+            <ul class="recent-list">
+              <li class="recent-item">
+                <img src="https://picsum.photos/seed/dest/80/80" alt="Destinos de viaje más populares del mundo"
+                  class="recent-thumb" />
+                <div class="recent-info">
+                  <p class="recent-title">Top Destinations to Visit in the World</p>
+                  <time class="recent-date" datetime="2021-01-02">January 02, 2021</time>
                 </div>
-                <div class="form-group">
-                  <label for="email" class="sr-only">Correo electrónico</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Email Address"
-                    class="form-input"
-                    required
-                  />
+              </li>
+              <li class="recent-item">
+                <img src="https://picsum.photos/seed/vr/80/80"
+                  alt="Persona usando gafas de realidad virtual en un entorno digital" class="recent-thumb" />
+                <div class="recent-info">
+                  <p class="recent-title">Experience the Future of the 3D Gaming Experience</p>
+                  <time class="recent-date" datetime="2021-01-04">January 04, 2021</time>
                 </div>
-                <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
-              </form>
-            </div>
+              </li>
+              <li class="recent-item">
+                <img src="https://picsum.photos/seed/peak/80/80"
+                  alt="Vista panorámica desde la cima de una montaña al atardecer" class="recent-thumb" />
+                <div class="recent-info">
+                  <p class="recent-title">Take a Trip to The End of The World</p>
+                  <time class="recent-date" datetime="2021-01-05">January 05, 2021</time>
+                </div>
+              </li>
+            </ul>
+          </div>
 
-           
-            <div class="widget widget--categories">
-              <h3 class="widget__title">Categories</h3>
-              <ul class="category-list">
-                <li class="category-item">
-                  <span class="category-name">Lifestyle</span>
-                  <span class="category-count">32</span>
-                </li>
-                <li class="category-item">
-                  <span class="category-name">Health</span>
-                  <span class="category-count">41</span>
-                </li>
-                <li class="category-item">
-                  <span class="category-name">Gaming</span>
-                  <span class="category-count">27</span>
-                </li>
-                <li class="category-item">
-                  <span class="category-name">Travel</span>
-                  <span class="category-count">21</span>
-                </li>
-                <li class="category-item">
-                  <span class="category-name">Food</span>
-                  <span class="category-count">15</span>
-                </li>
-                <li class="category-item">
-                  <span class="category-name">Business</span>
-                  <span class="category-count">28</span>
-                </li>
-              </ul>
-            </div>
+        </aside>
 
-           
-            <div class="widget widget--recent">
-              <h3 class="widget__title">Recent Posts</h3>
-              <ul class="recent-list">
-                <li class="recent-item">
-                  <img
-                    src="https://picsum.photos/seed/dest/80/80"
-                    alt="Destinos de viaje más populares del mundo"
-                    class="recent-thumb"
-                  />
-                  <div class="recent-info">
-                    <p class="recent-title">Top Destinations to Visit in the World</p>
-                    <time class="recent-date" datetime="2021-01-02">January 02, 2021</time>
-                  </div>
-                </li>
-                <li class="recent-item">
-                  <img
-                    src="https://picsum.photos/seed/vr/80/80"
-                    alt="Persona usando gafas de realidad virtual en un entorno digital"
-                    class="recent-thumb"
-                  />
-                  <div class="recent-info">
-                    <p class="recent-title">Experience the Future of the 3D Gaming Experience</p>
-                    <time class="recent-date" datetime="2021-01-04">January 04, 2021</time>
-                  </div>
-                </li>
-                <li class="recent-item">
-                  <img
-                    src="https://picsum.photos/seed/peak/80/80"
-                    alt="Vista panorámica desde la cima de una montaña al atardecer"
-                    class="recent-thumb"
-                  />
-                  <div class="recent-info">
-                    <p class="recent-title">Take a Trip to The End of The World</p>
-                    <time class="recent-date" datetime="2021-01-05">January 05, 2021</time>
-                  </div>
-                </li>
-              </ul>
-            </div>
-
-          </aside>
-
-        </div>
-      </section>
-
-    </main>
-
-    
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p class="footer-copy">&copy; 2024 The Daily Read. All rights reserved.</p>
-        <nav class="footer-nav" aria-label="Navegación del pie de página">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">Contact</a>
-        </nav>
       </div>
-    </footer>
+    </section>
 
-  </body>
+  </main>
+
+  <!-- pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2024 The Daily Read. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+
 </html>

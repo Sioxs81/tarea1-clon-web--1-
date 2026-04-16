@@ -2,7 +2,7 @@
 
 **Estudiante:** Demian Ramírez Sandoval C36462  
 **Curso:** Multimedios — HTML & CSS  
-**Sitio clonado:** Blog genérico de contenido editoral 
+**Sitio clonado:** Blog genérico de contenido editoral
 
 ---
 
